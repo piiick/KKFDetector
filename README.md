@@ -143,17 +143,8 @@ http://yyy.com -> kkFileView [4.4.0]
 - 本工具仅用于：
   - 合法授权测试
   - 本地安全研究
+  - 自查漏洞
 - 请勿用于非法用途
-
-------
-
-## 🔥 可扩展方向
-
--  增加漏洞 PoC 验证（真实利用检测）
--  支持更多组件（nginx / Tomcat / SpringBoot）
--  GUI 界面集成（Fyne / Walk）
--  JSON 输出格式
--  指纹库外部化（类似 Wappalyzer）
 
 ------
 
