@@ -166,4 +166,4 @@ http://yyy.com -> kkFileView [4.4.0]
 
 ## 📜 License
 
-仅供学习与研究使用。
+本项目采用 MIT许可证 开源。
